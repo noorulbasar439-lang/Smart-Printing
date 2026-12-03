@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Specification | SMART PRINTING</title>
+    <meta
+      name="description"
+      content="Configure printing finishes, quantity tiers, and request an immediate commercial quotation from Smart Printing."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content" style="padding-top: var(--header-height);">
+      <section class="section section--warm" style="padding-top: 2.5rem;">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb" style="color: var(--color-ink-muted); margin-bottom: 2rem;">
+            <a href="/index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="/products.html">Products</a>
+            <span aria-hidden="true">/</span>
+            <a href="/category.html" id="pdp-breadcrumb-cat">Category</a>
+            <span aria-hidden="true">/</span>
+            <span id="pdp-breadcrumb-name" style="color: var(--color-ink-primary); font-weight: 600;">Product</span>
+          </nav>
+
+          <div class="pdp-grid">
+            <div class="pdp-gallery">
+              <div class="pdp-main-frame">
+                <div class="product-card-fallback" hidden>
+                  <span>SMART PRINTING Studio</span>
+                </div>
+                <img
+                  id="pdp-main-img"
+                  src="/src/assets/images/hero_print_suite_1796282515417.jpg"
+                  alt="Printing product showcase"
+                  referrerpolicy="no-referrer"
+                  onerror="this.style.display='none'; this.previousElementSibling.hidden=false;"
+                />
+              </div>
+              <div class="pdp-spec-strip" id="pdp-specs-grid"></div>
+            </div>
+
+            <div class="pdp-module">
+              <span class="pdp-category-line" id="pdp-category-line"></span>
+              <h1 class="pdp-title" id="pdp-title"></h1>
+              <p class="section-lead" id="pdp-desc" style="font-size: 1rem;"></p>
+
+              <div class="pdp-price-row">
+                <span class="pdp-price tabular-nums" id="pdp-price"></span>
+                <span class="pdp-unit" id="pdp-unit"></span>
+              </div>
+
+              <div class="pdp-options-group">
+                <span class="form-label">Select Finishing Specification</span>
+                <div class="pdp-option-buttons" id="pdp-finish-options"></div>
+              </div>
+
+              <div class="pdp-options-group">
+                <span class="form-label">Select Production Run Quantity</span>
+                <div class="pdp-option-buttons" id="pdp-qty-options"></div>
+              </div>
+
+              <div class="pdp-cta-group">
+                <a href="/quote.html" id="pdp-quote-btn" class="btn btn--primary btn--lg">
+                  Request Quote for Configuration <span data-icon="arrow-right"></span>
+                </a>
+                <a
+                  href="#"
+                  id="pdp-whatsapp-btn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--gold btn--lg"
+                >
+                  <span data-icon="message-circle"></span> Order via WhatsApp
+                </a>
+              </div>
+
+              <ul class="pdp-features-list">
+                <li>
+                  <span data-icon="check-circle"></span>
+                  <span>Prepress CMYK &amp; bleed review included prior to printing</span>
+                </li>
+                <li>
+                  <span data-icon="shield-check"></span>
+                  <span>Color-calibrated commercial output with strict QC inspection</span>
+                </li>
+                <li>
+                  <span data-icon="globe"></span>
+                  <span>Direct courier delivery across Riyadh, Jeddah, Dammam &amp; all KSA</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--grey">
+        <div class="container">
+          <div class="section-header-row">
+            <div class="section-header-copy">
+              <span class="section-kicker">Continue Exploring</span>
+              <h2 class="section-heading">Related Print Products</h2>
+            </div>
+            <a href="/products.html" class="btn btn--outline-dark">View Full Catalog</a>
+          </div>
+          <div class="products-grid" id="pdp-related-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script type="module" src="/src/js/pages/product.ts"></script>
+  </body>
+</html>

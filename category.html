@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Categories | SMART PRINTING</title>
+    <meta
+      name="description"
+      content="Explore Smart Printing's seven specialized commercial printing categories across Saudi Arabia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <a href="/products.html">Products</a>
+            <span aria-hidden="true">/</span>
+            <span id="category-breadcrumb-current">Category</span>
+          </nav>
+          <span class="section-kicker" style="color: var(--color-gold-400);">Specialized Print Division</span>
+          <h1 class="display-title page-hero-title" id="category-hero-title">Business &amp; Stationery</h1>
+          <p class="page-hero-lead" id="category-hero-lead"></p>
+        </div>
+      </section>
+
+      <section class="section section--grey" style="padding-block: 1.75rem;">
+        <div class="container">
+          <div class="filter-tabs" id="category-switcher" aria-label="Switch product category"></div>
+        </div>
+      </section>
+
+      <section class="section section--warm">
+        <div class="container">
+          <div class="split-editorial" style="margin-bottom: 4rem;">
+            <div class="split-editorial-media">
+              <img
+                id="category-spotlight-img"
+                src="/src/assets/images/cat_business_stationery_1796282516232.jpg"
+                alt="Category studio photography"
+                referrerpolicy="no-referrer"
+              />
+            </div>
+            <div style="display: flex; flex-direction: column; justify-content: center; gap: 1.25rem;">
+              <span class="section-kicker">Division Capabilities</span>
+              <h2 class="section-heading">Production &amp; Material Standards</h2>
+              <ul class="pdp-features-list" id="category-capabilities" style="border-top: none; padding-top: 0;"></ul>
+              <div style="padding-top: 0.5rem;">
+                <a href="/quote.html" id="category-quote-link" class="btn btn--primary">
+                  Request Quote for This Category
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="section-header-row">
+            <div class="section-header-copy">
+              <span class="section-kicker">Available Products</span>
+              <h2 class="section-heading">Products in This Category</h2>
+            </div>
+            <a href="/products.html" class="btn btn--outline-dark">View All 7 Categories</a>
+          </div>
+          <div class="products-grid" id="category-products-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script type="module" src="/src/js/pages/category.ts"></script>
+  </body>
+</html>

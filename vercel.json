@@ -1,0 +1,12 @@
+{
+  "cleanUrls": false,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/about", "destination": "/about.html" },
+    { "source": "/products", "destination": "/products.html" },
+    { "source": "/category", "destination": "/category.html" },
+    { "source": "/product", "destination": "/product.html" },
+    { "source": "/quote", "destination": "/quote.html" },
+    { "source": "/contact", "destination": "/contact.html" }
+  ]
+}

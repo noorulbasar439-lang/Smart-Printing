@@ -1,0 +1,6 @@
+{
+  "name": "SMART PRINTING",
+  "description": "Luxury commercial printing, packaging, signage, and corporate branding solutions across Saudi Arabia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

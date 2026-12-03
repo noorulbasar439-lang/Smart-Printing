@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Printing Products | SMART PRINTING</title>
+    <meta
+      name="description"
+      content="Browse all commercial printing, packaging, signage, apparel, and corporate gifting products by Smart Printing Saudi Arabia."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>All Products</span>
+          </nav>
+          <span class="section-kicker" style="color: var(--color-gold-400);">Complete Commercial Directory</span>
+          <h1 class="display-title page-hero-title">All Printing Products</h1>
+          <p class="page-hero-lead">
+            Filter across our 7 commercial divisions, popular essentials, new releases, and luxury custom editions.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--warm">
+        <div class="container">
+          <div class="catalog-toolbar">
+            <div class="catalog-toolbar-top">
+              <div class="search-box">
+                <span id="catalog-search-icon"></span>
+                <label for="catalog-search" class="sr-only">Search printing products</label>
+                <input
+                  type="search"
+                  id="catalog-search"
+                  class="form-input"
+                  placeholder="Search business cards, rigid boxes, banners..."
+                />
+              </div>
+
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 0.85rem 1rem;">
+                <span id="catalog-count" class="tabular-nums" style="font-size: 0.85rem; color: var(--color-ink-muted);"></span>
+                <label for="catalog-sort" class="sr-only">Sort products</label>
+                <select id="catalog-sort" class="form-select" style="width: auto; min-width: 190px;">
+                  <option value="featured">Sort: Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="name">Name: A to Z</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="filter-tabs" id="catalog-collection-tabs" aria-label="Filter by collection"></div>
+            <div class="filter-tabs" id="catalog-category-tabs" aria-label="Filter by category"></div>
+          </div>
+
+          <div class="products-grid" id="catalog-grid"></div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script type="module" src="/src/js/pages/products.ts"></script>
+  </body>
+</html>

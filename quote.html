@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Request a Quote | SMART PRINTING</title>
+    <meta
+      name="description"
+      content="Request an itemized commercial printing, packaging, or signage quotation and upload your print artwork directly."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles/tokens.css" />
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/components.css" />
+    <link rel="stylesheet" href="/src/styles/pages.css" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div id="site-header"></div>
+
+    <main id="main-content">
+      <section class="page-hero">
+        <div class="container">
+          <nav class="breadcrumb" aria-label="Breadcrumb">
+            <a href="/index.html">Home</a>
+            <span aria-hidden="true">/</span>
+            <span>Request a Quote</span>
+          </nav>
+          <span class="section-kicker" style="color: var(--color-gold-400);">Commercial Estimating Studio</span>
+          <h1 class="display-title page-hero-title">Request a Printing Quotation</h1>
+          <p class="page-hero-lead">
+            Provide your item, run volume, finishing preferences, and optional press-ready artwork for a prompt corporate quotation.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section--warm">
+        <div class="container">
+          <div class="quote-layout">
+            <aside class="quote-aside" data-animate="reveal">
+              <span class="section-kicker" style="color: var(--color-gold-400);">Prepress &amp; Turnaround</span>
+              <h3>Fast, Transparent Print Estimating</h3>
+              <p>
+                Whether ordering 250 cotton business cards or 10,000 rigid retail boxes, our Riyadh estimators confirm exact lead times and substrate availability within 4 business hours.
+              </p>
+              <ul class="quote-aside-list">
+                <li>
+                  <span data-icon="file-check"></span>
+                  <span>Accepts PDF, AI, EPS, SVG, PNG &amp; JPG files up to 25MB</span>
+                </li>
+                <li>
+                  <span data-icon="clock"></span>
+                  <span>Express 24-hour digital production available in Riyadh</span>
+                </li>
+                <li>
+                  <span data-icon="package"></span>
+                  <span>Custom CAD dielines engineered for packaging runs</span>
+                </li>
+                <li>
+                  <span data-icon="globe"></span>
+                  <span>Insured commercial shipping to every Saudi region</span>
+                </li>
+              </ul>
+              <a
+                href="#"
+                id="quote-page-whatsapp"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--gold"
+                style="width: 100%;"
+              >
+                <span data-icon="message-circle"></span> Prefer WhatsApp? Message Estimator
+              </a>
+            </aside>
+
+            <div id="quote-page-form-mount" data-animate="reveal"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="site-footer"></div>
+    <script type="module" src="/src/js/pages/quote.ts"></script>
+  </body>
+</html>
